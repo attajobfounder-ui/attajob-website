@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7FCFF">
+<title>Privacy settings · AttaJob</title>
+<meta name="description" content="Manage cookie preferences and privacy requests for AttaJob.">
+<link rel="icon" href="../assets/img/badge.webp">
+<link rel="preload" href="../assets/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+
+<!--
+  OPTIONAL THIRD-PARTY TAGS (analytics / marketing)
+  Never add a normal <script> for these. Add them in this inert form so they
+  load only after the visitor grants that category in the consent manager:
+    <script type="text/plain" data-consent="analytics" data-src="https://vendor.example/tag.js"></script>
+    <script type="text/plain" data-consent="marketing"> /* vendor inline snippet */ </script>
+  Then list the vendor in legal/cookies.html and legal/privacy.html and bump consentVersion
+  in assets/config.js so every visitor is asked again. See README.md.
+-->
+</head>
+<body>
+<header class="nav">
+  <div class="nav-bar">
+    <a class="logo" href="../index.html" aria-label="Attajob.ai home"><span class="mark"><img src="../assets/img/mark.png" alt=""></span><img class="word" src="../assets/img/word-navy.png" alt="Attajob"></a>
+    <nav class="links" aria-label="Main">
+      <a class="btn-ghost" href="../index.html#how">How it works</a>
+      <div class="signin-wrap">
+        <button class="btn-ghost" type="button" data-signin aria-expanded="false" aria-controls="signin-pop">Sign In</button>
+        <div class="pop" id="signin-pop" role="dialog" aria-label="Sign in">
+          <strong>Accounts open with the beta.</strong>
+          There’s nothing to sign in to yet. Join the waitlist and we’ll email you when your spot opens.
+          <a href="../index.html#signup" data-close-pop>Join the waitlist →</a>
+        </div>
+      </div>
+      <a class="btn sm" href="../index.html#signup">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Your privacy choices</span>
+      <h1>Privacy settings</h1>
+      <p class="lede">Review your cookie choices, withdraw consent, and make requests about your personal information.</p>
+    </div>
+  </div>
+  <div class="page-body">
+    <div class="wrap">
+      <div class="cards">
+        <section class="card" aria-labelledby="pref-h">
+          <h2 id="pref-h">Cookie preferences</h2>
+          <p>Choose which optional cookies AttaJob may use. Essential ones keep the site working and are always on.</p>
+          <div data-cc-inline></div>
+          <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center">
+            <button type="button" class="btn-line" data-cc-withdraw>Withdraw consent</button>
+            <p style="font-size:14px;color:var(--muted);flex:1;min-width:220px">Turns analytics and marketing off, deletes their cookies and stored IDs from this browser, and stops their scripts.</p>
+          </div>
+        </section>
+        <div class="stack">
+          <section class="card" aria-labelledby="rec-h">
+            <h2 id="rec-h">Your consent record</h2>
+            <p>What this browser has recorded about your choice.</p>
+            <dl class="kv" data-cc-record></dl>
+          </section>
+          <section class="card" aria-labelledby="data-h">
+            <h2 id="data-h">Your personal information</h2>
+            <p>Ask for a copy of your information, or ask us to delete or correct it.</p>
+            <ul class="link-list">
+              <li><a href="data-requests.html?type=access">Request a copy of my data <span aria-hidden="true">→</span></a></li>
+              <li><a href="data-requests.html?type=deletion">Request deletion of my data <span aria-hidden="true">→</span></a></li>
+              <li><a href="data-requests.html?type=correction">Correct my data <span aria-hidden="true">→</span></a></li>
+              <li><a href="data-requests.html?type=optout">Opt out of sale / sharing <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </section>
+          <section class="card" aria-labelledby="pol-h">
+            <h2 id="pol-h">Policies</h2>
+            <ul class="link-list">
+              <li><a href="privacy.html">Privacy Policy <span aria-hidden="true">→</span></a></li>
+              <li><a href="cookies.html">Cookie Policy <span aria-hidden="true">→</span></a></li>
+              <li><a href="terms.html">Terms of Service <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <a class="logo" href="../index.html" aria-label="Attajob.ai home"><span class="mark"><img src="../assets/img/mark.png" alt=""></span><img class="word" src="../assets/img/word-white.png" alt="Attajob"></a>
+      <span class="foot-tag">Your job search, on autopilot. © 2026</span>
+    </div>
+    <nav aria-label="Privacy and legal">
+      <ul class="foot-links">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="data-requests.html">Data requests</a></li>
+        <li><a href="privacy-settings.html">Privacy settings</a></li>
+        <li><button type="button" data-cc-open>Cookie preferences</button></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/config.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script src="../assets/consent.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

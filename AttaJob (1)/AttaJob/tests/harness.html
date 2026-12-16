@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consent test harness (not for production)</title>
+<link rel="stylesheet" href="../assets/site.css">
+<!-- Blocked tags exactly as they would be added to real pages -->
+<script type="text/plain" data-consent="analytics" data-src="fake-analytics.js"></script>
+<script type="text/plain" data-consent="marketing" data-src="fake-pixel.js"></script>
+<script type="text/plain" data-consent="marketing">window.__inlinePixelRan = true;</script>
+</head>
+<body>
+<main style="padding:40px"><h1>Consent test harness</h1><p>Used by tests/test_consent.py only.</p></main>
+<footer><div class="wrap"><ul class="foot-links"><li><button type="button" data-cc-open>Cookie preferences</button></li></ul></div></footer>
+<script src="../assets/config.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script src="../assets/consent.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

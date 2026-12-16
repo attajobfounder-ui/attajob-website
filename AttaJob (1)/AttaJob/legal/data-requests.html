@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7FCFF">
+<title>Data requests · AttaJob</title>
+<meta name="description" content="Request a copy, correction or deletion of your personal information held by AttaJob.">
+<link rel="icon" href="../assets/img/badge.webp">
+<link rel="preload" href="../assets/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+
+<!--
+  OPTIONAL THIRD-PARTY TAGS (analytics / marketing)
+  Never add a normal <script> for these. Add them in this inert form so they
+  load only after the visitor grants that category in the consent manager:
+    <script type="text/plain" data-consent="analytics" data-src="https://vendor.example/tag.js"></script>
+    <script type="text/plain" data-consent="marketing"> /* vendor inline snippet */ </script>
+  Then list the vendor in legal/cookies.html and legal/privacy.html and bump consentVersion
+  in assets/config.js so every visitor is asked again. See README.md.
+-->
+</head>
+<body>
+<header class="nav">
+  <div class="nav-bar">
+    <a class="logo" href="../index.html" aria-label="Attajob.ai home"><span class="mark"><img src="../assets/img/mark.png" alt=""></span><img class="word" src="../assets/img/word-navy.png" alt="Attajob"></a>
+    <nav class="links" aria-label="Main">
+      <a class="btn-ghost" href="../index.html#how">How it works</a>
+      <div class="signin-wrap">
+        <button class="btn-ghost" type="button" data-signin aria-expanded="false" aria-controls="signin-pop">Sign In</button>
+        <div class="pop" id="signin-pop" role="dialog" aria-label="Sign in">
+          <strong>Accounts open with the beta.</strong>
+          There’s nothing to sign in to yet. Join the waitlist and we’ll email you when your spot opens.
+          <a href="../index.html#signup" data-close-pop>Join the waitlist →</a>
+        </div>
+      </div>
+      <a class="btn sm" href="../index.html#signup">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Your privacy choices</span>
+      <h1>Data requests</h1>
+      <p class="lede">Ask for a copy of your personal information, or ask us to correct or delete it.</p>
+    </div>
+  </div>
+  <div class="page-body">
+    <div class="wrap">
+      <div class="cards">
+        <section class="card" aria-labelledby="req-h">
+          <h2 id="req-h">Make a request</h2>
+          <p>Tell us what you’d like us to do. We’ll verify your identity before acting on it.</p>
+          <div class="form-status warn" data-request-setup style="margin-top:16px">This form isn’t connected yet, so requests can’t be sent from this page. Until it is, contact <span class="ph">[PRIVACY CONTACT EMAIL]</span>.</div>
+          <form class="form" data-privacy-request novalidate>
+            <fieldset class="field">
+              <legend>What would you like to do?</legend>
+              <div class="radios">
+                <label><input type="radio" name="type" value="access" required checked> Get a copy of my data</label>
+                <label><input type="radio" name="type" value="deletion"> Delete my data</label>
+                <label><input type="radio" name="type" value="correction"> Correct my data</label>
+                <label><input type="radio" name="type" value="optout"> Opt out of sale / sharing / targeted ads</label>
+                <label><input type="radio" name="type" value="other"> Something else</label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="rq-email">Email address</label>
+              <span class="hint" id="rq-email-h">The email you used with AttaJob, so we can find your information and reply.</span>
+              <input id="rq-email" name="email" type="email" required autocomplete="email" aria-describedby="rq-email-h">
+            </div>
+            <div class="field">
+              <label for="rq-name">Full name <span style="font-weight:400;color:var(--dim)">(optional)</span></label>
+              <input id="rq-name" name="fullname" type="text" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="rq-region">Where do you live?</label>
+              <span class="hint" id="rq-region-h">Your rights and our response times depend on where you live.</span>
+              <select id="rq-region" name="region" required aria-describedby="rq-region-h">
+                <option value="">Choose one</option>
+                <option>European Economic Area</option>
+                <option>United Kingdom</option>
+                <option>United States – California</option>
+                <option>United States – another state</option>
+                <option>South Korea</option>
+                <option>Somewhere else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rq-details">Details <span style="font-weight:400;color:var(--dim)">(optional)</span></label>
+              <span class="hint" id="rq-details-h">Anything that helps us handle your request. Please don’t include ID documents here.</span>
+              <textarea id="rq-details" name="details" maxlength="2000" aria-describedby="rq-details-h"></textarea>
+            </div>
+            <label class="check"><input type="checkbox" name="confirm" required> I am the person this request is about, or I am authorised to act for them.</label>
+            <p style="font-size:13.5px;color:var(--dim)">We use what you enter here only to handle your request and keep a record of it. It is never sent to analytics or advertising tools.</p>
+            <div><button class="btn" type="submit">Send request <span class="arr" aria-hidden="true">→</span></button></div>
+            <div class="form-status" data-status role="status" tabindex="-1"></div>
+          </form>
+        </section>
+        <div class="stack">
+          <section class="card" aria-labelledby="next-h">
+            <h2 id="next-h">What happens next</h2>
+            <ol style="margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:15px;display:grid;gap:8px">
+              <li>We confirm we’ve received your request.</li>
+              <li>We verify your identity, usually by email.</li>
+              <li>We act on it within the time the law gives us <span class="ph">[CONFIRM per region]</span>, and tell you what we did.</li>
+              <li>If we can’t do all of it, we explain why and how to appeal or complain.</li>
+            </ol>
+          </section>
+          <section class="card" aria-labelledby="cookie-h">
+            <h2 id="cookie-h">Only want to change cookies?</h2>
+            <p>You don’t need to send a request for that.</p>
+            <ul class="link-list">
+              <li><a href="privacy-settings.html">Open privacy settings <span aria-hidden="true">→</span></a></li>
+              <li><a href="privacy.html#rights">Read about your rights <span aria-hidden="true">→</span></a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <a class="logo" href="../index.html" aria-label="Attajob.ai home"><span class="mark"><img src="../assets/img/mark.png" alt=""></span><img class="word" src="../assets/img/word-white.png" alt="Attajob"></a>
+      <span class="foot-tag">Your job search, on autopilot. © 2026</span>
+    </div>
+    <nav aria-label="Privacy and legal">
+      <ul class="foot-links">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="data-requests.html">Data requests</a></li>
+        <li><a href="privacy-settings.html">Privacy settings</a></li>
+        <li><button type="button" data-cc-open>Cookie preferences</button></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/config.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+<script src="../assets/consent.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
